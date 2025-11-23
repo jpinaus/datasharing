@@ -1,0 +1,26 @@
+# OCI Authentication
+# Copy this file to terraform.tfvars and fill in your actual values
+
+tenancy_ocid     = "ocid1.tenancy.oc1..aaaaaaaa..."
+user_ocid        = "ocid1.user.oc1..aaaaaaaa..."
+fingerprint      = "xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx"
+private_key_path = "~/.oci/oci_api_key.pem"
+region           = "uk-london-1"
+
+# Compartment
+compartment_ocid = "ocid1.compartment.oc1..aaaaaaaa..."
+
+# VCN Configuration (Optional - defaults are provided)
+# vcn_display_name = "london-vcn"
+# vcn_dns_label    = "londonvcn"
+# vcn_cidr_block   = "10.0.0.0/16"
+
+# Public Subnet Configuration (Optional - defaults are provided)
+# public_subnet_name      = "public-subnet"
+# public_subnet_dns_label = "public"
+# public_subnet_cidr      = "10.0.1.0/24"
+
+# Private Subnet Configuration (Optional - defaults are provided)
+# private_subnet_name      = "private-subnet"
+# private_subnet_dns_label = "private"
+# private_subnet_cidr      = "10.0.2.0/24"
